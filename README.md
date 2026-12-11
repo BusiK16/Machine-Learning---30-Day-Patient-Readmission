@@ -179,12 +179,46 @@ Feature importance reflects how the model uses variables when making predictions
 
 The results indicate that the selected model has limited predictive discrimination despite achieving a relatively high recall at the selected threshold.
 
-Key limitations include:
+ Key limitations include:
 
 - The dataset contains a limited number of patient admission records.
 - The available predictors may not capture all factors influencing readmission.
 - The model generates a relatively high number of false-positive predictions.
 - The difference between training and test ROC-AUC indicates potential overfitting.
+
+## 9. How to Run the Project
+
+Clone or download the repository.
+
+Open the notebook in Databricks or a compatible Jupyter environment.
+
+Upload or make the supplied dataset available in the environment.
+
+Update the dataset path in the notebook if necessary.
+
+Run the notebook sequentially from the first cell to the last.
+
+Review the outputs, visualisations and model evaluation results.
+
+## 10. Conclusion
+
+This project demonstrates the application of the machine learning workflow, from data preprocessing and exploratory analysis to feature selection, model development, hyperparameter tuning and final evaluation.
+
+Although the selected Decision Tree demonstrated the ability to identify a proportion of actual readmission cases, its overall predictive performance was limited.
+
+The project highlights the importance of data quality, appropriate feature selection, cross-validation, threshold selection and honest model evaluation when developing predictive solutions for healthcare applications.
+
+## 11. Acknowledgements and References
+
+BrightLearn – Machine Learning Case Study: Patient Readmission.
+
+Pedregosa et al. (2011) – Scikit-learn: Machine Learning in Python.
+
+Harris et al. (2020) – Array Programming with NumPy.
+
+McKinney (2010) – Data Structures for Statistical Computing in Python.
+
+
 
 Further investigation could include additional clinical and demographic variables, alternative modelling approaches, improved class imbalance strategies and validation using larger, representative hospital datasets.
 
